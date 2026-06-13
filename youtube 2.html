@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f9f9f9;
+}
+
+/* Navbar */
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:60px;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    border-bottom:1px solid #ddd;
+    z-index:1000;
+}
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.menu{
+    font-size:22px;
+    cursor:pointer;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.logo-icon{
+    background:red;
+    color:white;
+    width:32px;
+    height:24px;
+    border-radius:6px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:12px;
+}
+
+.search-container{
+    display:flex;
+    width:45%;
+}
+
+.search-container input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:25px 0 0 25px;
+    outline:none;
+}
+
+.search-btn{
+    width:60px;
+    border:1px solid #ccc;
+    border-left:none;
+    background:#f2f2f2;
+    border-radius:0 25px 25px 0;
+    cursor:pointer;
+}
+
+.right{
+    display:flex;
+    gap:20px;
+    font-size:20px;
+}
+
+/* Sidebar */
+.sidebar{
+    position:fixed;
+    top:60px;
+    left:0;
+    width:220px;
+    height:100%;
+    background:white;
+    border-right:1px solid #ddd;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:15px 20px;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    background:#f2f2f2;
+}
+
+/* Content */
+.content{
+    margin-left:240px;
+    margin-top:80px;
+    padding:20px;
+}
+
+.video-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+    gap:20px;
+}
+
+.video{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.thumbnail{
+    width:100%;
+    height:180px;
+    background:#ddd;
+}
+
+.thumbnail iframe{
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+.info{
+    padding:12px;
+}
+
+.title{
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.channel{
+    color:#666;
+    font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+
+    <div class="left">
+        <i class="fas fa-bars menu"></i>
+
+        <div class="logo">
+            <div class="logo-icon">▶</div>
+            <span>YouTube</span>
+        </div>
+    </div>
+
+    <div class="search-container">
+        <input type="text" placeholder="Search">
+        <button class="search-btn">
+            <i class="fas fa-search"></i>
+        </button>
+    </div>
+
+    <div class="right">
+        <i class="fas fa-video"></i>
+        <i class="fas fa-bell"></i>
+        <i class="fas fa-user-circle"></i>
+    </div>
+
+</div>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <ul>
+        <li><i class="fas fa-home"></i> Home</li>
+        <li><i class="fas fa-film"></i> Shorts</li>
+        <li><i class="fas fa-play-circle"></i> Subscriptions</li>
+        <li><i class="fas fa-history"></i> History</li>
+        <li><i class="fas fa-list"></i> Playlist</li>
+        <li><i class="fas fa-thumbs-up"></i> Liked Videos</li>
+        <li><i class="fas fa-cog"></i> Settings</li>
+    </ul>
+</div>
+
+<!-- Main Content -->
+<div class="content">
+
+    <div class="video-grid">
+
+        <div class="video">
+            <div class="thumbnail">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                allowfullscreen></iframe>
+            </div>
+            <div class="info">
+                <div class="title">Sample Video 1</div>
+                <div class="channel">Channel Name</div>
+            </div>
+        </div>
+
+        <div class="video">
+            <div class="thumbnail">
+                <iframe src="https://www.youtube.com/embed/9bZkp7q19f0"
+                allowfullscreen></iframe>
+            </div>
+            <div class="info">
+                <div class="title">Sample Video 2</div>
+                <div class="channel">Channel Name</div>
+            </div>
+        </div>
+
+        <div class="video">
+            <div class="thumbnail">
+                <iframe src="https://www.youtube.com/embed/kJQP7kiw5Fk"
+                allowfullscreen></iframe>
+            </div>
+            <div class="info">
+                <div class="title">Sample Video 3</div>
+                <div class="channel">Channel Name</div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
